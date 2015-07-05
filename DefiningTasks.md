@@ -54,5 +54,5 @@ Task lists grow and get re-arranged like this all the time - as you explore each
 Information about exactly how to move tasks will be posted soon in the [[UserInterface]] section.
 
 Other examples for structuring ToDoLists are available:
-* [[ConsultantExample]] for a consultant with clients
-* [[EmployeeExample]] for a company employee
+* Example for a [consultant](ConsultantExample) with clients
+* Example for a company [employee](EmployeeExample)
