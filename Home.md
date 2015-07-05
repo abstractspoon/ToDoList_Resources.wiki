@@ -4,6 +4,8 @@ This is an ongoing Work In Progress (WIP). Please suggest corrections and enhanc
 
 Please report general [repo issues](https://github.com/abstractspoon/ToDoList_Resources/issues) separately, and comments/suggestions/bugs for the software itself in the [forum](http://www.codeproject.com/Articles/5371/ToDoList).
 
+Note that the Pages sidebar on this page is auto-generated, with page in alphabetical order, not in functional order. This might be replaced soon. Github is a little weird about the wiki features that it supports.
+
 Thanks for your support and patience.
 
 ## Quick jumps to new content
