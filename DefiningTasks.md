@@ -51,4 +51,8 @@ Finally, note above that with a random thought process, the various tasks seem o
 
 Task lists grow and get re-arranged like this all the time - as you explore each task you think about more specific things that need to be done. You might estimate a business project to take 50 hours but to document that you'll need to think about each milestone, and what needs to be done to achieve each goal. So tasks routinely get added, shifted, and moved around in whatever way seems most appropriate.
 
-Information about exactly how to move tasks will be posted soon in the UserInterface section.
+Information about exactly how to move tasks will be posted soon in the [[UserInterface]] section.
+
+Other examples for structuring ToDoLists are available:
+* [[ConsultantExample]] for a consultant with clients
+* [[EmployeeExample]] for a company employee
