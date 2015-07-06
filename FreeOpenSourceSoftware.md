@@ -2,7 +2,7 @@ The English word "free" has at least two meanings:
 * No cost, no payment required, given freely and without obligation.
 * Liberty, openness, freedom, opportunity
 	
-The concept of Free and Open Source Software (FOSS) implies both of these meanings. ToDoList is provided at no cost or obligation. The source code is also open for anyone to take, view, modify, and use in any way they wish.
+The concept of Free and Open Source Software (FOSS) implies both of these meanings. ToDoList is provided at no cost. The source code is also open for anyone to take, view, and modify. While the software is "free", FOSS authors provide their software with a license, to protect themselves, and to set expectations for how the software is used and distributed. ToDoList is provided with the [The Eclipse Public License 1.0](http://opensource.org/licenses/eclipse-1.0.php). Please ensure that your usage is within the terms of this license.
 
 There are many reasons for open-sourcing software.
 * To allow people an opportunity to check it for issues and to report bugs.
